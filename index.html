@@ -4,17 +4,34 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Web de barbadodev</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header>
-    <h1>Hola, esta es la web de barbadodev</h1>
-    <p>Proyecto personal de prácticas en DAW con Git y GitHub.</p>
-  </header>
-  <main>
-    <p>Repositorio inicial preparado para colaborar mediante ramas y pull requests.</p>
-  </main>
-  <footer>
-    <p>&copy; 2026 barbadodev</p>
-  </footer>
+  <div class="container">
+    <header>
+      <h1>Hola, esta es la web de barbadodev</h1>
+      <p class="subtitle">Proyecto personal de prácticas en DAW con Git y GitHub.</p>
+    </header>
+
+    <main>
+      <section class="card" aria-labelledby="sobre-mi-titulo">
+        <h2 id="sobre-mi-titulo">Sobre mí</h2>
+        <p>Estudiante de Desarrollo de Aplicaciones Web aprendiendo flujo colaborativo con ramas, commits y pull requests.</p>
+      </section>
+
+      <section class="card" aria-labelledby="tecnologias-titulo">
+        <h2 id="tecnologias-titulo">Tecnologías en práctica</h2>
+        <ul>
+          <li>HTML5 semántico</li>
+          <li>CSS3 moderno</li>
+          <li>Git y GitHub (ramas y revisión de código)</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 barbadodev · <a href="https://github.com/barbadodev/web-barbado">Repositorio en GitHub</a></p>
+    </footer>
+  </div>
 </body>
 </html>
